@@ -1,0 +1,959 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Khoá học CHA MẸ TỈNH THỨC · CON THÀNH THIÊN TÀI — Vân Long hướng dẫn cha mẹ đọc Bản đồ Tâm Hồn Con qua Tâm số học. Đăng ký buổi miễn phí." />
+  <title>Cha Mẹ Tỉnh Thức · Con Thành Thiên Tài — Vân Long</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --sand:    #F5EFE4;
+      --sand-dk: #EDE3D0;
+      --brown:   #8B5E3C;
+      --brown-dk:#6B4226;
+      --green:   #4A7C59;
+      --green-lt:#EAF3EC;
+      --text:    #2C2C2C;
+      --text-sm: #555;
+      --white:   #FFFFFF;
+      --radius:  12px;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Be Vietnam Pro', sans-serif;
+      background: var(--white);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    /* ── UTILS ── */
+    .container { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+    .text-center { text-align: center; }
+    .mt-8  { margin-top: 8px; }
+    .mt-16 { margin-top: 16px; }
+    .mt-24 { margin-top: 24px; }
+    .mt-32 { margin-top: 32px; }
+    .mt-48 { margin-top: 48px; }
+
+    /* ── BUTTONS ── */
+    .btn {
+      display: inline-block;
+      padding: 16px 36px;
+      border-radius: 50px;
+      font-size: 17px;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+      border: none;
+      transition: transform .15s, box-shadow .15s;
+    }
+    .btn:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(0,0,0,.15); }
+    .btn-primary  { background: var(--green);  color: var(--white); }
+    .btn-outline  { background: transparent; border: 2px solid var(--green); color: var(--green); }
+    .btn-full { display: block; width: 100%; text-align: center; }
+
+    /* ── SECTION LABEL ── */
+    .section-label {
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--green);
+    }
+
+    /* ── DIVIDER ── */
+    hr.soft { border: none; border-top: 1px solid #E0D8CC; margin: 0; }
+
+    /* ════════════════════════════════
+       HERO
+    ════════════════════════════════ */
+    #hero {
+      background: linear-gradient(160deg, var(--sand) 0%, #FDF8F1 100%);
+      padding: 72px 0 60px;
+      text-align: center;
+    }
+
+    #hero .khoahoc-tag {
+      display: inline-block;
+      background: var(--green-lt);
+      color: var(--green);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 6px 18px;
+      border-radius: 50px;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      margin-bottom: 28px;
+    }
+
+    #hero h1 {
+      font-size: clamp(26px, 5vw, 40px);
+      font-weight: 800;
+      line-height: 1.3;
+      color: var(--brown-dk);
+      max-width: 640px;
+      margin: 0 auto;
+    }
+
+    #hero h1 em {
+      font-style: normal;
+      color: var(--green);
+    }
+
+    #hero .sub {
+      margin-top: 20px;
+      font-size: 17px;
+      color: var(--text-sm);
+      max-width: 540px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    #hero .cta-group {
+      margin-top: 36px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      justify-content: center;
+    }
+
+    #hero .hero-img {
+      margin-top: 48px;
+      width: 100%;
+      max-width: 560px;
+      border-radius: var(--radius);
+      overflow: hidden;
+      margin-left: auto;
+      margin-right: auto;
+      background: var(--sand-dk);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 280px;
+    }
+
+    #hero .hero-img img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .img-placeholder {
+      color: var(--brown);
+      font-size: 14px;
+      opacity: .6;
+      padding: 48px 24px;
+      text-align: center;
+    }
+
+    /* ════════════════════════════════
+       PAIN
+    ════════════════════════════════ */
+    #pain {
+      padding: 72px 0;
+      background: var(--white);
+    }
+
+    #pain h2 {
+      font-size: clamp(22px, 4vw, 30px);
+      font-weight: 800;
+      color: var(--brown-dk);
+      margin-top: 12px;
+    }
+
+    .pain-list {
+      margin-top: 36px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .pain-item {
+      background: var(--sand);
+      border-left: 4px solid var(--brown);
+      border-radius: 0 var(--radius) var(--radius) 0;
+      padding: 18px 20px;
+      font-size: 16px;
+      color: var(--text);
+      font-style: italic;
+    }
+
+    #pain .close-note {
+      margin-top: 32px;
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--green);
+    }
+
+    /* ════════════════════════════════
+       MECHANISM
+    ════════════════════════════════ */
+    #mechanism {
+      padding: 72px 0;
+      background: var(--green-lt);
+    }
+
+    #mechanism h2 {
+      font-size: clamp(22px, 4vw, 30px);
+      font-weight: 800;
+      color: var(--brown-dk);
+      margin-top: 12px;
+    }
+
+    #mechanism .intro {
+      margin-top: 20px;
+      font-size: 16px;
+      color: var(--text-sm);
+    }
+
+    .feature-list {
+      margin-top: 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .feature-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 16px 20px;
+    }
+
+    .feature-icon {
+      font-size: 22px;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .feature-item p {
+      font-size: 15px;
+      color: var(--text);
+    }
+
+    #mechanism .mechanism-img {
+      margin-top: 36px;
+      background: var(--sand-dk);
+      border-radius: var(--radius);
+      min-height: 200px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* ════════════════════════════════
+       PROOF
+    ════════════════════════════════ */
+    #proof {
+      padding: 72px 0;
+      background: var(--white);
+    }
+
+    #proof h2 {
+      font-size: clamp(22px, 4vw, 30px);
+      font-weight: 800;
+      color: var(--brown-dk);
+      margin-top: 12px;
+    }
+
+    .proof-grid {
+      margin-top: 32px;
+      display: flex;
+      gap: 28px;
+      align-items: flex-start;
+      flex-wrap: wrap;
+    }
+
+    .proof-avatar {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      background: var(--sand-dk);
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .proof-avatar img { width: 100%; height: 100%; object-fit: cover; }
+
+    .proof-bio { flex: 1; min-width: 200px; }
+
+    .credential-list {
+      margin-top: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .credential-item {
+      font-size: 15px;
+      color: var(--text);
+      display: flex;
+      gap: 10px;
+    }
+
+    .credential-item .pin { color: var(--green); flex-shrink: 0; }
+
+    .quote-box {
+      margin-top: 32px;
+      background: var(--sand);
+      border-radius: var(--radius);
+      padding: 24px 28px;
+      border-left: 4px solid var(--brown);
+    }
+
+    .quote-box p {
+      font-size: 16px;
+      font-style: italic;
+      color: var(--text);
+      line-height: 1.75;
+    }
+
+    .quote-box cite {
+      display: block;
+      margin-top: 12px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--brown);
+      font-style: normal;
+    }
+
+    /* ════════════════════════════════
+       OFFER
+    ════════════════════════════════ */
+    #offer {
+      padding: 72px 0;
+      background: var(--sand);
+    }
+
+    #offer h2 {
+      font-size: clamp(22px, 4vw, 30px);
+      font-weight: 800;
+      color: var(--brown-dk);
+      margin-top: 12px;
+    }
+
+    .pricing-grid {
+      margin-top: 36px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+
+    .pricing-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 28px 22px;
+      border: 2px solid transparent;
+      position: relative;
+      transition: border-color .2s;
+    }
+
+    .pricing-card.featured {
+      border-color: var(--green);
+    }
+
+    .badge-featured {
+      position: absolute;
+      top: -12px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--green);
+      color: var(--white);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 14px;
+      border-radius: 50px;
+      white-space: nowrap;
+    }
+
+    .pricing-card .tier { font-size: 13px; font-weight: 600; color: var(--green); text-transform: uppercase; letter-spacing: .08em; }
+    .pricing-card .price { font-size: 28px; font-weight: 800; color: var(--brown-dk); margin-top: 6px; }
+    .pricing-card .price-note { font-size: 13px; color: var(--text-sm); }
+    .pricing-card .duration { font-size: 14px; color: var(--text-sm); margin-top: 6px; }
+    .pricing-card hr { margin: 16px 0; border: none; border-top: 1px solid var(--sand-dk); }
+    .pricing-card ul { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+    .pricing-card ul li { font-size: 14px; color: var(--text); display: flex; gap: 8px; }
+    .pricing-card ul li::before { content: "✓"; color: var(--green); font-weight: 700; flex-shrink: 0; }
+    .pricing-card .card-cta { margin-top: 22px; }
+
+    .guarantee-note {
+      margin-top: 16px;
+      font-size: 13px;
+      color: var(--green);
+      font-weight: 600;
+      text-align: center;
+    }
+
+    /* ════════════════════════════════
+       CURRICULUM
+    ════════════════════════════════ */
+    #curriculum {
+      padding: 72px 0;
+      background: var(--white);
+    }
+
+    #curriculum h2 {
+      font-size: clamp(22px, 4vw, 30px);
+      font-weight: 800;
+      color: var(--brown-dk);
+      margin-top: 12px;
+    }
+
+    .session-list {
+      margin-top: 32px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .session-card {
+      border: 1px solid var(--sand-dk);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+
+    .session-header {
+      background: var(--sand);
+      padding: 16px 20px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .session-num {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: var(--green);
+      color: var(--white);
+      font-weight: 700;
+      font-size: 15px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .session-title { font-weight: 700; font-size: 16px; color: var(--brown-dk); }
+
+    .session-body {
+      padding: 16px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .session-body li {
+      font-size: 15px;
+      color: var(--text);
+      display: flex;
+      gap: 10px;
+      list-style: none;
+    }
+
+    .session-body li::before { content: "→"; color: var(--green); flex-shrink: 0; }
+
+    /* ════════════════════════════════
+       FAQ
+    ════════════════════════════════ */
+    #faq {
+      padding: 72px 0;
+      background: var(--sand);
+    }
+
+    #faq h2 {
+      font-size: clamp(22px, 4vw, 30px);
+      font-weight: 800;
+      color: var(--brown-dk);
+      margin-top: 12px;
+    }
+
+    .faq-list {
+      margin-top: 32px;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    details {
+      background: var(--white);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+
+    details + details { margin-top: 8px; }
+
+    summary {
+      padding: 20px 22px;
+      font-weight: 600;
+      font-size: 15px;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      color: var(--text);
+    }
+
+    summary::-webkit-details-marker { display: none; }
+
+    summary::after {
+      content: "+";
+      font-size: 22px;
+      color: var(--green);
+      flex-shrink: 0;
+      transition: transform .2s;
+    }
+
+    details[open] summary::after { transform: rotate(45deg); }
+
+    .faq-body {
+      padding: 0 22px 20px;
+      font-size: 15px;
+      color: var(--text-sm);
+      line-height: 1.75;
+    }
+
+    /* ════════════════════════════════
+       GUARANTEE + FINAL CTA
+    ════════════════════════════════ */
+    #cta-final {
+      padding: 80px 0;
+      background: linear-gradient(160deg, var(--brown-dk) 0%, #4A3020 100%);
+      text-align: center;
+      color: var(--white);
+    }
+
+    #cta-final .guarantee-icon { font-size: 48px; }
+
+    #cta-final h2 {
+      font-size: clamp(20px, 4vw, 28px);
+      font-weight: 800;
+      margin-top: 16px;
+    }
+
+    #cta-final .guarantee-text {
+      margin-top: 16px;
+      font-size: 16px;
+      opacity: .85;
+      max-width: 520px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    #cta-final .scarcity {
+      margin-top: 36px;
+      font-size: 18px;
+      font-weight: 700;
+      color: #FFD580;
+    }
+
+    #cta-final .cta-group {
+      margin-top: 28px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      justify-content: center;
+    }
+
+    #cta-final .btn-primary {
+      background: var(--white);
+      color: var(--brown-dk);
+      font-size: 18px;
+      padding: 18px 42px;
+    }
+
+    #cta-final .btn-outline {
+      border-color: rgba(255,255,255,.5);
+      color: var(--white);
+    }
+
+    #cta-final .hint {
+      margin-top: 16px;
+      font-size: 13px;
+      opacity: .6;
+    }
+
+    /* ════════════════════════════════
+       FOOTER
+    ════════════════════════════════ */
+    footer {
+      background: #1E1610;
+      color: rgba(255,255,255,.5);
+      text-align: center;
+      padding: 24px;
+      font-size: 13px;
+    }
+
+    /* ════════════════════════════════
+       STICKY CTA BAR (mobile)
+    ════════════════════════════════ */
+    .sticky-bar {
+      display: none;
+      position: fixed;
+      bottom: 0; left: 0; right: 0;
+      background: var(--green);
+      padding: 14px 20px;
+      z-index: 999;
+      text-align: center;
+    }
+
+    .sticky-bar a {
+      color: var(--white);
+      font-weight: 700;
+      font-size: 16px;
+      text-decoration: none;
+    }
+
+    @media (max-width: 600px) {
+      .sticky-bar { display: block; }
+      body { padding-bottom: 60px; }
+      .proof-grid { flex-direction: column; align-items: center; }
+      .proof-bio { text-align: center; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ═══════════════ HERO ═══════════════ -->
+<section id="hero">
+  <div class="container">
+    <span class="khoahoc-tag">Khoá học · Cuối tháng 5/2026</span>
+
+    <h1>
+      Con bạn không bướng bỉnh —<br />
+      con đang nói một <em>ngôn ngữ</em><br />
+      mà bạn chưa biết cách đọc.
+    </h1>
+
+    <p class="sub">
+      Tâm số học tiết lộ <strong>Bản đồ Tâm Hồn</strong> riêng của từng đứa trẻ —
+      giúp cha mẹ đồng hành đúng cách, thay vì vật lộn mỗi ngày.
+    </p>
+
+    <div class="cta-group">
+      <a href="https://zalo.me/0000000000" class="btn btn-primary" target="_blank" rel="noopener">
+        Nhắn Zalo đăng ký ngay →
+      </a>
+      <a href="#offer" class="btn btn-outline">Xem các gói học</a>
+    </div>
+
+    <div class="hero-img">
+      <!-- Thay bằng: <img src="anh-van-long.jpg" alt="Vân Long và học viên" /> -->
+      <p class="img-placeholder">📸 Ảnh Vân Long + học viên<br />(thay thẻ img vào đây)</p>
+    </div>
+  </div>
+</section>
+
+<hr class="soft" />
+
+<!-- ═══════════════ PAIN ═══════════════ -->
+<section id="pain">
+  <div class="container">
+    <span class="section-label">Bạn có đang ở đây không?</span>
+    <h2>Những câu hỏi mà cha mẹ không dám nói thành lời</h2>
+
+    <div class="pain-list">
+      <div class="pain-item">"Con mình học giỏi, nhưng sao lúc nào cũng lo lắng, thiếu tự tin?"</div>
+      <div class="pain-item">"Mình nói bao nhiêu lần mà con không nghe — không biết mình làm sai điều gì?"</div>
+      <div class="pain-item">"Nhiều phương pháp dạy con quá — thử hết mà vẫn không thấy thay đổi thật sự."</div>
+      <div class="pain-item">"Con bùng phát cảm xúc, mình không biết xử lý — cuối cùng lại la hét rồi hối hận."</div>
+      <div class="pain-item">"Sợ rằng nếu không làm đúng ngay bây giờ, sẽ để lại vết thương trong lòng con."</div>
+    </div>
+
+    <p class="close-note mt-32">Bạn không sai. Bạn chỉ chưa có công cụ đúng.</p>
+  </div>
+</section>
+
+<hr class="soft" />
+
+<!-- ═══════════════ MECHANISM ═══════════════ -->
+<section id="mechanism">
+  <div class="container">
+    <span class="section-label">Giải pháp</span>
+    <h2>Bản đồ Tâm Hồn Con</h2>
+
+    <p class="intro">
+      Mỗi đứa trẻ sinh ra với một bản đồ tâm hồn riêng — được mã hoá trong ngày sinh.
+      Tâm số học không phải tử vi hay bói toán. Đây là hệ thống đọc tâm lý sâu giúp cha mẹ hiểu:
+    </p>
+
+    <div class="feature-list">
+      <div class="feature-item">
+        <span class="feature-icon">🧠</span>
+        <p>Con thuộc <strong>kiểu học</strong> nào — nghe, nhìn, hay hành động?</p>
+      </div>
+      <div class="feature-item">
+        <span class="feature-icon">💥</span>
+        <p>Con bị <strong>kích hoạt cảm xúc</strong> bởi điều gì — và cách giải toả đúng?</p>
+      </div>
+      <div class="feature-item">
+        <span class="feature-icon">🌱</span>
+        <p><strong>Phẩm chất tự nhiên</strong> của con cần được nuôi dưỡng ra sao?</p>
+      </div>
+      <div class="feature-item">
+        <span class="feature-icon">🔑</span>
+        <p>Tại sao cùng một cách dạy lại <strong>hiệu quả với con này, thất bại với con kia</strong>?</p>
+      </div>
+    </div>
+
+    <div class="mechanism-img mt-32">
+      <!-- Thay bằng: <img src="demo-ban-do.jpg" alt="Demo đọc Bản đồ Tâm Hồn" style="width:100%;border-radius:12px" /> -->
+      <p class="img-placeholder">📹 Video ngắn / ảnh demo đọc Bản đồ<br />(thay thẻ img/video vào đây)</p>
+    </div>
+  </div>
+</section>
+
+<hr class="soft" />
+
+<!-- ═══════════════ PROOF ═══════════════ -->
+<section id="proof">
+  <div class="container">
+    <span class="section-label">Về Vân Long</span>
+    <h2>Người đã đi qua hành trình này trước bạn</h2>
+
+    <div class="proof-grid mt-32">
+      <div class="proof-avatar">
+        <!-- Thay bằng: <img src="anh-chan-dung.jpg" alt="Vân Long" /> -->
+        <span style="font-size:48px">🙂</span>
+      </div>
+      <div class="proof-bio">
+        <div class="credential-list">
+          <div class="credential-item">
+            <span class="pin">📌</span>
+            <span><strong>3 năm</strong> công tác tại <strong>Viện Đào tạo Bách Khoa</strong> — dạy kỹ năng sống, trại hè, phát triển con người</span>
+          </div>
+          <div class="credential-item">
+            <span class="pin">📌</span>
+            <span>Cựu giáo viên & huấn luyện viên tại <strong>Tổ chức Giáo dục Seroto</strong> — đơn vị đã đồng hành hơn <strong>10.000 phụ huynh</strong></span>
+          </div>
+          <div class="credential-item">
+            <span class="pin">📌</span>
+            <span>Chứng chỉ: <strong>Coach Tâm Số Học · Coach Tỉnh Thức · Coach Dạy Con Trong Hạnh Phúc</strong></span>
+          </div>
+          <div class="credential-item">
+            <span class="pin">📌</span>
+            <span>Đang hoàn thiện sách: <em>"Từ lạc lối trở về ánh sáng"</em></span>
+          </div>
+        </div>
+        <p class="mt-16" style="font-size:14px;color:var(--text-sm)">Sứ mệnh: Giúp <strong>10.000 gia đình Việt</strong> sống trong hạnh phúc và tỉnh thức.</p>
+      </div>
+    </div>
+
+    <div class="quote-box mt-32">
+      <p>"Mình từng là người cha lạc lối — không biết cách kết nối với chính mình, nói gì đến kết nối với con. Hành trình tìm lại bản thân dạy mình rằng: muốn con thay đổi, cha mẹ phải thay đổi trước."</p>
+      <cite>— Vân Long</cite>
+    </div>
+  </div>
+</section>
+
+<hr class="soft" />
+
+<!-- ═══════════════ OFFER ═══════════════ -->
+<section id="offer">
+  <div class="container">
+    <span class="section-label">Đăng ký</span>
+    <h2 class="text-center">Chọn hành trình phù hợp với bạn</h2>
+
+    <div class="pricing-grid mt-48">
+
+      <!-- Tier 1 -->
+      <div class="pricing-card">
+        <div class="tier">Buổi Khám Phá</div>
+        <div class="price">Tuỳ tâm</div>
+        <div class="price-note">cúng dường</div>
+        <div class="duration">1 buổi · 19h – 20h15</div>
+        <hr />
+        <ul>
+          <li>Giới thiệu Bản đồ Tâm Hồn</li>
+          <li>Demo thực tế ngay trong buổi</li>
+          <li>Phù hợp nếu muốn trải nghiệm trước</li>
+        </ul>
+        <div class="card-cta mt-24">
+          <a href="https://zalo.me/0000000000" class="btn btn-outline btn-full" target="_blank" rel="noopener">Đăng ký miễn phí</a>
+        </div>
+      </div>
+
+      <!-- Tier 2 — Featured -->
+      <div class="pricing-card featured">
+        <div class="badge-featured">Phổ biến nhất</div>
+        <div class="tier">Khoá Full</div>
+        <div class="price">888.000đ</div>
+        <div class="price-note">cho cả 3 buổi</div>
+        <div class="duration">3 buổi · 19h – 20h15</div>
+        <hr />
+        <ul>
+          <li>Bản đồ đầy đủ của con bạn</li>
+          <li>Phương pháp nuôi dạy cá nhân hoá</li>
+          <li>Hoàn 100% sau buổi 1 nếu chưa phù hợp</li>
+          <li>Ghi lại buổi học để xem lại</li>
+        </ul>
+        <div class="card-cta mt-24">
+          <a href="https://zalo.me/0000000000" class="btn btn-primary btn-full" target="_blank" rel="noopener">Đăng ký ngay →</a>
+        </div>
+      </div>
+
+      <!-- Tier 3 -->
+      <div class="pricing-card">
+        <div class="tier">Mentor 3 Tháng</div>
+        <div class="price">8.800.000đ</div>
+        <div class="price-note">đồng hành 1:1</div>
+        <div class="duration">3 tháng · riêng tư</div>
+        <hr />
+        <ul>
+          <li>Đồng hành xuyên suốt mỗi tuần</li>
+          <li>Xử lý từng tình huống thật của gia đình</li>
+          <li>Chuyển hoá sâu, lâu dài</li>
+          <li>Chỉ 5 slot — đang mở đăng ký</li>
+        </ul>
+        <div class="card-cta mt-24">
+          <a href="https://zalo.me/0000000000" class="btn btn-outline btn-full" target="_blank" rel="noopener">Hỏi thêm thông tin</a>
+        </div>
+      </div>
+
+    </div>
+
+    <p class="guarantee-note mt-16">🔒 Bảo đảm hoàn tiền 100% sau buổi 1 nếu chưa phù hợp — không cần giải thích.</p>
+  </div>
+</section>
+
+<hr class="soft" />
+
+<!-- ═══════════════ CURRICULUM ═══════════════ -->
+<section id="curriculum">
+  <div class="container">
+    <span class="section-label">Nội dung khoá học</span>
+    <h2>3 buổi — 3 bước chuyển hoá</h2>
+
+    <div class="session-list mt-32">
+
+      <div class="session-card">
+        <div class="session-header">
+          <div class="session-num">1</div>
+          <div class="session-title">Đọc Bản Đồ Tâm Hồn Con</div>
+        </div>
+        <ul class="session-body">
+          <li>Giải mã ngày sinh của con — 9 kiểu tính cách và cách phản ứng</li>
+          <li>Xác định phẩm chất cốt lõi và điểm mù của con bạn</li>
+          <li>Thực hành: đọc bản đồ ngay trong buổi học</li>
+        </ul>
+      </div>
+
+      <div class="session-card">
+        <div class="session-header">
+          <div class="session-num">2</div>
+          <div class="session-title">Ngôn Ngữ Kết Nối</div>
+        </div>
+        <ul class="session-body">
+          <li>Học cách nói chuyện theo đúng "tần số" của từng con</li>
+          <li>Xử lý bùng phát cảm xúc — kỹ thuật tỉnh thức trong khoảnh khắc căng thẳng</li>
+          <li>Thiết lập ranh giới yêu thương: không la hét, không bất lực</li>
+        </ul>
+      </div>
+
+      <div class="session-card">
+        <div class="session-header">
+          <div class="session-num">3</div>
+          <div class="session-title">Văn Hoá Gia Đình Tỉnh Thức</div>
+        </div>
+        <ul class="session-body">
+          <li>Xây dựng thói quen gia đình: bữa tối, trước giờ ngủ, khi xảy ra xung đột</li>
+          <li>Nuôi dưỡng tự chủ và tư duy độc lập trong con</li>
+          <li>Lộ trình tiếp theo cho gia đình bạn</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<hr class="soft" />
+
+<!-- ═══════════════ FAQ ═══════════════ -->
+<section id="faq">
+  <div class="container">
+    <span class="section-label">Câu hỏi thường gặp</span>
+    <h2>Bạn đang băn khoăn điều gì?</h2>
+
+    <div class="faq-list mt-32">
+
+      <details>
+        <summary>Tâm số học có phải bói toán không?</summary>
+        <div class="faq-body">Không. Tâm số học là hệ thống phân tích tâm lý dựa trên ngày sinh — tương tự như MBTI hay Enneagram, nhưng được cá nhân hoá hơn. Không cần tin vào tâm linh để áp dụng hiệu quả.</div>
+      </details>
+
+      <details>
+        <summary>Con tôi mấy tuổi thì phù hợp?</summary>
+        <div class="faq-body">Khoá học dành cho cha mẹ có con từ <strong>3–12 tuổi</strong> — giai đoạn hình thành tính cách quan trọng nhất. Phụ huynh có con lớn hơn vẫn thu hoạch được nhiều giá trị.</div>
+      </details>
+
+      <details>
+        <summary>Học online có hiệu quả không?</summary>
+        <div class="faq-body">Buổi học được tổ chức theo nhóm nhỏ (tối đa 20–30 người) — đủ nhỏ để Vân Long đọc bản đồ cá nhân và xử lý tình huống thực tế của từng gia đình. Không phải lý thuyết chung chung.</div>
+      </details>
+
+      <details>
+        <summary>Nếu học rồi không áp dụng được thì sao?</summary>
+        <div class="faq-body">Khoá Full có <strong>bảo đảm hoàn 100%</strong> sau buổi 1 nếu bạn cảm thấy chưa phù hợp — không hỏi lý do. Bạn không có gì để mất khi thử.</div>
+      </details>
+
+      <details>
+        <summary>Tôi bận, không đảm bảo tham dự đủ 3 buổi?</summary>
+        <div class="faq-body">Ghi lại buổi học sẽ được gửi riêng cho học viên Khoá Full — bạn có thể xem lại bất cứ lúc nào, không lo bỏ lỡ.</div>
+      </details>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ FINAL CTA ═══════════════ -->
+<section id="cta-final">
+  <div class="container">
+    <div class="guarantee-icon">🛡️</div>
+    <h2>Cam kết của Vân Long</h2>
+    <p class="guarantee-text">
+      "Nếu sau buổi 1 bạn thấy chưa phù hợp — mình hoàn lại 100%, không điều kiện.
+      Mình tin vào giá trị mình trao. Nếu bạn không cảm thấy bất kỳ điều gì thay đổi — mình sẽ hoàn tiền ngay."
+    </p>
+
+    <p class="scarcity">Khoá học bắt đầu cuối tháng 5/2026 · Chỉ còn vài chỗ trong nhóm nhỏ</p>
+
+    <div class="cta-group">
+      <a href="https://zalo.me/0000000000" class="btn btn-primary" target="_blank" rel="noopener">
+        Nhắn Zalo đăng ký ngay →
+      </a>
+      <a href="#offer" class="btn btn-outline">Xem lại các gói</a>
+    </div>
+
+    <p class="hint">Gõ "ĐĂNG KÝ" → Vân Long phản hồi trong 24h</p>
+  </div>
+</section>
+
+<!-- ═══════════════ FOOTER ═══════════════ -->
+<footer>
+  <p>© 2026 Vân Long · Tâm Số Học Ứng Dụng trong Nuôi Dạy Con Tỉnh Thức</p>
+</footer>
+
+<!-- Sticky CTA bar (mobile only) -->
+<div class="sticky-bar">
+  <a href="https://zalo.me/0000000000" target="_blank" rel="noopener">Nhắn Zalo đăng ký → Tuỳ tâm / 888k</a>
+</div>
+
+</body>
+</html>
